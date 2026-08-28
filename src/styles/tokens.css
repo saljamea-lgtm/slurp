@@ -1,0 +1,174 @@
+:root {
+  /* ---- Archive token system (source of truth) ---- */
+  --archive-paper: #f3ecde;
+  --archive-paper-light: #faf6ed;
+  --archive-paper-deep: #e8decc;
+  --archive-ink: #251c16;
+  --archive-muted: #756957;
+  --archive-line: #b9aa8e;
+  --archive-line-soft: #d6cbb8;
+  --archive-sidebar: #1d1c19;
+  --archive-sidebar-raised: #27251f;
+  --archive-brass: #b28a48;
+  --archive-brass-light: #d2b477;
+  --archive-brass-text: #806334;
+  --archive-burgundy: #781f2a;
+  --archive-burgundy-dark: #57151e;
+  --archive-green: #53623d;
+  --archive-green-dark: #38442a;
+  --archive-focus: #a83a49;
+  --archive-danger: #9a2d2d;
+
+  /* ---- Backward-compatible aliases used throughout existing component CSS ---- */
+  --paper: var(--archive-paper);
+  --paper-deep: var(--archive-paper-deep);
+  --card: var(--archive-paper-light);
+  --card-raised: var(--archive-paper-light);
+  --ink: var(--archive-ink);
+  --ink-soft: var(--archive-muted);
+  --ink-faint: var(--archive-muted);
+  --rule: var(--archive-line-soft);
+  --rule-strong: var(--archive-line);
+
+  --green: var(--archive-green);
+  --green-tint: #e4e7da;
+  --burgundy: var(--archive-burgundy);
+  --burgundy-tint: #ecdbdb;
+  --burgundy-deep: var(--archive-burgundy-dark);
+  --gold: var(--archive-brass);
+  --gold-tint: #ece1c9;
+  --gold-deep: #8a6a34;
+
+  --focus-ring: var(--archive-focus);
+
+  /* No remote font requests: system-stack serif/sans/mono only. */
+  --font-display: Georgia, "Iowan Old Style", "Palatino Linotype", "Source Serif 4", serif;
+  --font-body: -apple-system, "Segoe UI", "Source Sans 3", system-ui, sans-serif;
+  --font-mono: ui-monospace, "SFMono-Regular", "IBM Plex Mono", Consolas, monospace;
+
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 6px;
+
+  --shadow-card: none;
+  --shadow-raised: 0 6px 24px rgba(37, 28, 22, 0.22);
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+
+  --nav-height: 60px;
+  --header-height: 64px;
+  --rail-width: 188px;
+  --rail-width-compact: 76px;
+
+  color-scheme: light;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+  overflow-x: hidden;
+}
+
+body {
+  background: var(--archive-paper);
+  color: var(--archive-ink);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  color: var(--archive-ink);
+  margin: 0;
+  letter-spacing: -0.01em;
+}
+
+p {
+  margin: 0;
+}
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+button {
+  font-family: inherit;
+}
+
+a {
+  color: var(--archive-burgundy);
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Visible, deliberate focus states everywhere */
+:focus-visible {
+  outline: 3px solid var(--archive-focus);
+  outline-offset: 2px;
+  border-radius: var(--radius-sm);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link {
+  position: absolute;
+  left: 8px;
+  top: -48px;
+  background: var(--archive-ink);
+  color: var(--archive-paper-light);
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-sm);
+  z-index: 200;
+  transition: top 0.15s ease;
+}
+
+.skip-link:focus {
+  top: 8px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

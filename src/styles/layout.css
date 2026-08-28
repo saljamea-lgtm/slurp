@@ -1,0 +1,344 @@
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ---------- Header / letterhead ---------- */
+
+.institute-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: var(--paper);
+  padding: var(--space-3) var(--space-4) 0;
+}
+
+.institute-header__inner {
+  max-width: 1080px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  padding-bottom: var(--space-3);
+}
+
+.institute-header__brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+.institute-header__wordmark {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.institute-header__name {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1.1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.institute-header__short {
+  display: none;
+}
+
+.institute-header__tagline {
+  font-size: 0.72rem;
+  color: var(--ink-soft);
+  font-style: italic;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.institute-header__rule {
+  height: 4px;
+  background-image: repeating-linear-gradient(
+      to right,
+      var(--ink) 0,
+      var(--ink) 100%
+    ),
+    none;
+  background-size: 100% 1px, 100% 1px;
+  background-position: top, bottom;
+  background-repeat: no-repeat;
+  position: relative;
+}
+
+.institute-header__rule::before,
+.institute-header__rule::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: var(--ink);
+}
+
+.institute-header__rule::before {
+  top: 0;
+}
+
+.institute-header__rule::after {
+  bottom: 0;
+}
+
+.institute-nav-desktop {
+  display: none;
+}
+
+@media (min-width: 760px) {
+  .institute-header__short {
+    display: none;
+  }
+
+  .institute-nav-desktop {
+    display: flex;
+    gap: var(--space-2);
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 0 var(--space-4);
+  }
+
+  .institute-nav-desktop button {
+    background: none;
+    border: none;
+    font-family: var(--font-body);
+    font-weight: 600;
+    font-size: 0.92rem;
+    color: var(--ink-soft);
+    padding: var(--space-3) var(--space-2);
+    cursor: pointer;
+    border-bottom: 3px solid transparent;
+    margin-bottom: -1px;
+  }
+
+  .institute-nav-desktop button:hover {
+    color: var(--ink);
+  }
+
+  .institute-nav-desktop button[aria-current="page"] {
+    color: var(--ink);
+    border-bottom-color: var(--burgundy);
+  }
+}
+
+/* ---------- Main content ---------- */
+
+.app-main {
+  flex: 1;
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: var(--space-5) var(--space-4) var(--space-8);
+  width: 100%;
+}
+
+@media (min-width: 900px) {
+  .app-main {
+    padding: var(--space-6) var(--space-5) var(--space-8);
+  }
+}
+
+.app-footer {
+  text-align: center;
+  padding: var(--space-6) var(--space-4);
+  font-size: 0.85rem;
+  color: var(--ink-faint);
+  border-top: 1px solid var(--rule);
+}
+
+/* Mobile bottom nav */
+
+.bottom-nav {
+  position: sticky;
+  bottom: 0;
+  z-index: 50;
+  display: flex;
+  background: var(--card-raised);
+  border-top: 1px solid var(--rule);
+  padding-bottom: env(safe-area-inset-bottom, 0);
+}
+
+@media (min-width: 760px) {
+  .bottom-nav {
+    display: none;
+  }
+}
+
+.bottom-nav button {
+  flex: 1;
+  background: none;
+  border: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 8px 2px 6px;
+  font-family: var(--font-body);
+  font-size: 0.66rem;
+  font-weight: 600;
+  color: var(--ink-faint);
+  cursor: pointer;
+}
+
+.bottom-nav button svg {
+  width: 20px;
+  height: 20px;
+}
+
+.bottom-nav button[aria-current="page"] {
+  color: var(--burgundy);
+}
+
+/* ---------- Grids ---------- */
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-5);
+}
+
+@media (min-width: 720px) {
+  .grid-2 {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.shop-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+}
+
+@media (min-width: 640px) {
+  .shop-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1000px) {
+  .shop-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-3);
+}
+
+@media (min-width: 560px) {
+  .stat-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.stat-card {
+  background: var(--card);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-md);
+  padding: var(--space-4);
+  text-align: center;
+}
+
+.stat-card__value {
+  font-family: var(--font-mono);
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: var(--ink);
+  display: block;
+}
+
+.stat-card__label {
+  font-size: 0.75rem;
+  color: var(--ink-soft);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.hero-top-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+  padding-bottom: 14px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid var(--archive-line-soft);
+}
+
+.hero-top-row__eyebrow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.hero__title {
+  font-size: clamp(1.9rem, 4.2vw, 3.4rem);
+  line-height: 1.05;
+  margin-bottom: var(--space-3);
+  max-width: 20ch;
+}
+
+.hero__tagline {
+  font-size: 1.05rem;
+  font-style: italic;
+  color: var(--ink-soft);
+  margin-bottom: var(--space-5);
+  max-width: 46ch;
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-bottom: var(--space-7);
+}
+
+.evidence-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-5);
+}
+
+@media (min-width: 900px) {
+  .evidence-grid {
+    grid-template-columns: 2fr 1fr;
+    align-items: start;
+  }
+}
+
+.field-note-panel {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+
+.field-note-panel__icon {
+  width: 28px;
+  height: 28px;
+  color: var(--archive-brass-text);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.field-note-panel__title {
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.field-note-panel__body {
+  color: var(--ink-soft);
+  font-size: 0.94rem;
+}
+

@@ -1,0 +1,132 @@
+[
+  {
+    "id": "bean-scene-cafe",
+    "name": "Bean Scene Cafe",
+    "address": "500 Castro St, Mountain View, CA",
+    "kind": "coffee-focused",
+    "status": "active"
+  },
+  {
+    "id": "1-oz-coffee",
+    "name": "1 Oz Coffee",
+    "address": "650 Castro St, Suite 130, Mountain View, CA",
+    "kind": "coffee-focused",
+    "status": "active"
+  },
+  {
+    "id": "sanaa-cafe",
+    "name": "Sana'a Cafe",
+    "address": "650 Castro St, Suite 110, Mountain View, CA",
+    "kind": "coffee-focused",
+    "status": "active"
+  },
+  {
+    "id": "starbucks-park-place",
+    "name": "Starbucks, Park Place",
+    "address": "750 Castro St, Mountain View, CA",
+    "kind": "coffee-focused",
+    "status": "active"
+  },
+  {
+    "id": "peets-castro",
+    "name": "Peet's Coffee",
+    "address": "420 Castro St, Mountain View, CA",
+    "kind": "coffee-focused",
+    "status": "active"
+  },
+  {
+    "id": "dana-street-roasting-company",
+    "name": "Dana Street Roasting Company",
+    "address": "744 W Dana St, Mountain View, CA",
+    "kind": "coffee-focused",
+    "status": "active",
+    "champion": "cappuccino",
+    "note": "Initial field finding by Sohail. Independent replication encouraged."
+  },
+  {
+    "id": "bloomsgiving",
+    "name": "Bloomsgiving",
+    "address": "301 Castro St, Mountain View, CA",
+    "kind": "coffee-focused",
+    "status": "active"
+  },
+  {
+    "id": "red-rock-coffee",
+    "name": "Red Rock Coffee",
+    "address": "201 Castro St, Mountain View, CA",
+    "kind": "coffee-focused",
+    "status": "active"
+  },
+  {
+    "id": "olympus-caffe-bakery",
+    "name": "Olympus Caffe & Bakery",
+    "address": "135 Castro St, Mountain View, CA",
+    "kind": "coffee-focused",
+    "status": "active"
+  },
+  {
+    "id": "sufi-coffee-shop",
+    "name": "Sufi Coffee Shop",
+    "address": "815 W El Camino Real, Mountain View, CA",
+    "kind": "coffee-focused",
+    "status": "unverified",
+    "note": "Operating status should be verified before fieldwork."
+  },
+  {
+    "id": "starbucks-el-camino",
+    "name": "Starbucks, El Camino",
+    "address": "175 E El Camino Real, Mountain View, CA",
+    "kind": "coffee-focused",
+    "status": "active"
+  },
+  {
+    "id": "paris-baguette",
+    "name": "Paris Baguette",
+    "address": "315 Castro St, Mountain View, CA",
+    "kind": "bakery-cafe",
+    "status": "active"
+  },
+  {
+    "id": "alexanders-patisserie",
+    "name": "Alexander's Patisserie",
+    "address": "209 Castro St, Mountain View, CA",
+    "kind": "bakery-cafe",
+    "status": "active"
+  },
+  {
+    "id": "maison-alyzee",
+    "name": "Maison Alyzée",
+    "address": "212 Castro St, Mountain View, CA",
+    "kind": "bakery-cafe",
+    "status": "active"
+  },
+  {
+    "id": "cafe-baklava",
+    "name": "Cafe Baklava",
+    "address": "341 Castro St, Mountain View, CA",
+    "kind": "bakery-cafe",
+    "status": "active"
+  },
+  {
+    "id": "cafe-ikebana",
+    "name": "Café Ikebana",
+    "address": "108 Castro St, Mountain View, CA",
+    "kind": "coffee-focused",
+    "status": "upcoming",
+    "note": "Announced as coming soon; opening date unknown. Exclude from active rankings."
+  },
+  {
+    "id": "crepevine",
+    "name": "Crepevine",
+    "address": "367 Castro St, Mountain View, CA",
+    "kind": "restaurant",
+    "status": "active",
+    "communitySubmitted": true,
+    "distanceVerified": false,
+    "submittedBy": "Sohail",
+    "coffeeKnown": true,
+    "coffeeOptions": ["cappuccino", "drip"],
+    "fieldNote": "Technically a restaurant. Scientifically a cappuccino source.",
+    "submittedAt": "2026-08-20T09:00:00.000Z"
+  }
+]
